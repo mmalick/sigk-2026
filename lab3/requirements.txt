@@ -1,0 +1,16 @@
+numpy==2.2.5
+Pillow==11.2.1
+moderngl==5.12.0
+moderngl-window==3.1.1
+pyrr==0.10.3
+PyWavefront==1.3.3
+pandas
+tqdm
+matplotlib
+opencv-python
+scipy
+torch
+torchvision
+lpips
+scikit-image
+flip-evaluator

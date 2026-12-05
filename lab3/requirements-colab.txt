@@ -1,0 +1,11 @@
+numpy
+Pillow
+pandas
+torch
+torchvision
+lpips
+scikit-image
+opencv-python
+tqdm
+matplotlib
+flip-evaluator
