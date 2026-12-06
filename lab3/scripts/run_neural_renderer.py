@@ -19,7 +19,7 @@ sys.path.insert(0, str(RENDERER / "src"))
 
 def main():
     parser = argparse.ArgumentParser(description="OpenGL Phong + wytrenowana sieć GAN.")
-    parser.add_argument("--checkpoint", default=str(ROOT / "checkpoints" / "best.pt"))
+    parser.add_argument("--checkpoint", default=str(ROOT / "checkpoints_v2" / "best.pt"))
     parser.add_argument("--seed", type=int, default=123)
     parser.add_argument("--frames", type=int, default=0)
     parser.add_argument("--output-dir", default="")
